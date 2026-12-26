@@ -1,8 +1,14 @@
 from django.db import models
 import os
+import django.utils.timezone
 
 class Category(models.Model):
     name = models.CharField(max_length=100, unique=True, blank=False)
+    
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    is_active = models.BooleanField(default=True)
 
     class Meta:
         verbose_name_plural = "Categories"
@@ -18,6 +24,12 @@ class Grocery(models.Model):
     name = models.CharField(max_length=150, unique=True, blank=False)
     category = models.ForeignKey(Category, on_delete=models.PROTECT, related_name="groceries")
     image = models.ImageField(upload_to=grocery_image_upload_path)
+
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    is_active = models.BooleanField(default=True)
+    is_perishable = models.BooleanField(default=False)
 
     class Meta:
         verbose_name_plural = "Groceries"
