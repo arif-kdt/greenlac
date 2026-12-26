@@ -56,6 +56,7 @@ INSTALLED_APPS = [
     # GreenLac applications
 
     'apps.core',
+    'apps.accounts'
 ]
 
 
