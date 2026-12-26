@@ -54,6 +54,8 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
 
     # GreenLac applications
+
+    'apps.core',
 ]
 
 
