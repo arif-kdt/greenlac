@@ -1,6 +1,5 @@
 from django.db import models
 import os
-import django.utils.timezone
 
 class Category(models.Model):
     name = models.CharField(max_length=100, unique=True, blank=False)
@@ -35,5 +34,19 @@ class Grocery(models.Model):
         verbose_name_plural = "Groceries"
 
 
+    def __str__(self):
+        return self.name
+
+
+class Island(models.Model):
+    name = models.CharField(max_length=150, unique=True, blank=False)
+    postal_code = models.CharField(max_length=50)
+
+    is_active = models.BooleanField(default=True)
+
+    class Meta:
+        verbose_name_plural = "Islands"
+    
+    
     def __str__(self):
         return self.name

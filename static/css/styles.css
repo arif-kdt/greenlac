@@ -1,0 +1,928 @@
+/* ========================================
+   GreenLac - Global Colour Palette
+======================================== */
+
+:root {
+    --primary: #173D2B;
+    --background: #F8F9F5;
+    --accent: #D6A84F;
+    --white: #FFFFFF;
+    --sage: #DCE8DC;
+    --text: #333D35;
+    --border: #E5E9E3;
+}
+
+
+/* ========================================
+   Global Styles
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ========================================
+   Navbar
+======================================== */
+
+.navbar {
+    background-color: var(--white);
+    padding: 10px 0;
+    box-shadow: 0 2px 8px rgba(23, 61, 43, 0.08);
+}
+
+/* Navbar Logo */
+
+.navbar-brand {
+    padding: 0;
+    margin: 0;
+}
+
+.navbar-brand img {
+    height: 55px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+
+/* ========================================
+   Navbar Links
+======================================== */
+
+.navbar .nav-link {
+    color: var(--primary);
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 12px;
+    transition: color 0.2s ease;
+}
+
+/* Active Link */
+
+.navbar .nav-link.active {
+    color: var(--accent);
+}
+
+/* Hover */
+
+.navbar .nav-link:hover {
+    color: var(--primary);
+}
+
+/* Dropdown Toggle */
+
+.navbar .dropdown-toggle::after {
+    vertical-align: middle;
+}
+
+
+/* ========================================
+   Accounts Dropdown
+======================================== */
+
+.navbar .dropdown-menu {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px;
+    min-width: 200px;
+    margin-top: 8px;
+
+    box-shadow: 0 5px 15px rgba(23, 61, 43, 0.10);
+}
+
+/* Dropdown Heading */
+
+.navbar .dropdown-header {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 8px 12px;
+}
+
+/* Dropdown Items */
+
+.navbar .dropdown-item {
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 9px 12px;
+    border-radius: 5px;
+    transition: background-color 0.2s ease;
+}
+
+/* Dropdown Hover */
+
+.navbar .dropdown-item:hover {
+    background-color: var(--sage);
+    color: var(--primary);
+}
+
+/* Dropdown Divider */
+
+.navbar .dropdown-divider {
+    border-color: var(--border);
+    margin: 5px 0;
+}
+
+
+/* ========================================
+   Mobile Navbar Toggler
+======================================== */
+
+.navbar .navbar-toggler {
+    border: 1px solid var(--primary);
+    padding: 6px 10px;
+}
+
+.navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(23, 61, 43, 0.15);
+}
+
+/* Custom Toggler Icon */
+
+.navbar .navbar-toggler-icon {
+    filter: brightness(0) saturate(100%) invert(19%) sepia(18%) saturate(1400%) hue-rotate(95deg) brightness(90%);
+}
+
+
+/* ========================================
+   Main Content
+======================================== */
+
+main {
+    padding: 30px 40px;
+}
+
+
+/* ========================================
+   Responsive Design
+======================================== */
+
+@media (max-width: 991.98px) {
+
+    .navbar-nav {
+        padding-top: 12px;
+    }
+
+    .navbar .nav-link {
+        padding: 10px 5px;
+    }
+
+    .navbar .dropdown-menu {
+        border: none;
+        box-shadow: none;
+        background-color: var(--background);
+        margin-top: 0;
+    }
+
+    main {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 575.98px) {
+
+    .navbar-brand img {
+        height: 45px;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
+
+
+
+/* ========================================
+   ABOUT PAGE
+======================================== */
+
+.about-hero {
+    background: var(--background);
+    padding: 85px 0;
+}
+
+.about-tag,
+.section-tag {
+    display: inline-block;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.about-hero h1 {
+    color: var(--primary);
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.about-hero h1 span {
+    color: var(--accent);
+}
+
+.about-hero p {
+    color: var(--text);
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.about-btn,
+.cta-btn {
+    background: var(--primary);
+    color: var(--white);
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.about-btn:hover,
+.cta-btn:hover {
+    background: var(--accent);
+    color: var(--primary);
+}
+
+.about-image img,
+.story-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+
+/* ========================================
+   OUR STORY
+======================================== */
+
+.about-story {
+    padding: 85px 0;
+    background: var(--white);
+}
+
+.about-story h2,
+.section-heading h2 {
+    color: var(--primary);
+    font-size: 36px;
+    font-weight: 750;
+    margin-bottom: 22px;
+}
+
+.about-story p {
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+
+/* ========================================
+   MISSION AND VISION
+======================================== */
+
+.mission-section,
+.why-greenlac {
+    padding: 85px 0;
+    background: var(--background);
+}
+
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.section-heading p {
+    color: var(--text);
+    line-height: 1.7;
+}
+
+.mission-card {
+    height: 100%;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 35px;
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.mission-card:hover,
+.benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(23, 61, 43, 0.08);
+}
+
+.mission-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--sage);
+    color: var(--primary);
+    font-size: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.mission-card h3 {
+    color: var(--primary);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    color: var(--text);
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   WHY GREENLAC
+======================================== */
+
+.why-greenlac {
+    background: var(--white);
+}
+
+.benefit-card {
+    height: 100%;
+    padding: 30px 22px;
+    text-align: center;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.benefit-card>i {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.benefit-card h4 {
+    color: var(--primary);
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.benefit-card p {
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   PAYMENT SECTION
+======================================== */
+
+.payment-section {
+    background: var(--sage);
+    padding: 65px 20px;
+}
+
+.payment-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.payment-content>i {
+    color: var(--primary);
+    font-size: 42px;
+}
+
+.payment-content h2 {
+    color: var(--primary);
+    font-size: 30px;
+    font-weight: 750;
+    margin: 20px 0;
+}
+
+.payment-content p {
+    color: var(--text);
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   CALL TO ACTION
+======================================== */
+
+.about-cta {
+    background: var(--primary);
+    padding: 75px 20px;
+}
+
+.about-cta h2 {
+    color: var(--white);
+    font-size: 36px;
+    font-weight: 750;
+    margin-bottom: 15px;
+}
+
+.about-cta p {
+    color: var(--sage);
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.cta-btn {
+    background: var(--accent);
+    color: var(--primary);
+}
+
+.cta-btn:hover {
+    background: var(--white);
+    color: var(--primary);
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 767px) {
+
+    .about-hero,
+    .about-story,
+    .mission-section,
+    .why-greenlac {
+        padding: 55px 0;
+    }
+
+    .about-image img,
+    .story-image img {
+        height: 280px;
+    }
+
+    .about-story h2,
+    .section-heading h2,
+    .payment-content h2,
+    .about-cta h2 {
+        font-size: 28px;
+    }
+
+    .mission-card {
+        padding: 25px;
+    }
+
+}
+
+
+/* ========================================
+   REGISTRATION PAGE
+======================================== */
+
+.register-section {
+    min-height: calc(100vh - 75px);
+    background-color: var(--background);
+    padding: 60px 15px;
+    display: flex;
+    align-items: center;
+}
+
+.register-card {
+    background-color: var(--white);
+    padding: 40px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(23, 61, 43, 0.07);
+}
+
+.register-card h2 {
+    color: var(--primary);
+    font-size: 30px;
+    font-weight: 750;
+    margin-bottom: 10px;
+}
+
+.register-card>div>p {
+    color: #777;
+    font-size: 14px;
+}
+
+.register-card .form-label {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.register-card .form-control {
+    min-height: 46px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 10px 13px;
+    font-size: 14px;
+}
+
+.register-card .form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(23, 61, 43, 0.12);
+}
+
+.register-card .form-control::placeholder {
+    color: #aaa;
+}
+
+.register-btn {
+    background-color: var(--primary);
+    color: var(--white);
+    min-height: 48px;
+    font-weight: 600;
+    border-radius: 7px;
+    transition: 0.3s ease;
+}
+
+.register-btn:hover {
+    background-color: var(--accent);
+    color: var(--primary);
+}
+
+.login-text {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.login-text a {
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.login-text a:hover {
+    color: var(--accent);
+}
+
+@media (max-width: 575px) {
+
+    .register-section {
+        padding: 30px 10px;
+    }
+
+    .register-card {
+        padding: 25px 20px;
+    }
+
+    .register-card h2 {
+        font-size: 25px;
+    }
+
+}
+
+
+/* Customer Login */
+
+.customer-login-section {
+    background-color: #F8F9F5;
+    min-height: 75vh;
+    padding: 70px 15px;
+    display: flex;
+    align-items: center;
+}
+
+.customer-login-card {
+    background-color: #FFFFFF;
+    padding: 40px;
+    border: 1px solid #E5E9E3;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(23, 61, 43, 0.08);
+}
+
+.customer-login-card h2 {
+    color: #173D2B;
+    font-weight: 700;
+}
+
+.customer-login-card p {
+    color: #667269;
+}
+
+.customer-login-card .form-label {
+    color: #173D2B;
+    font-weight: 600;
+}
+
+.customer-login-card .form-control {
+    min-height: 46px;
+    border: 1px solid #DCE8DC;
+    border-radius: 6px;
+}
+
+.customer-login-card .form-control:focus {
+    border-color: #173D2B;
+    box-shadow: 0 0 0 3px rgba(23, 61, 43, 0.12);
+}
+
+.customer-login-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    background-color: #173D2B;
+    color: #FFFFFF;
+    border: 1px solid #173D2B;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.customer-login-btn:hover {
+    background-color: #D6A84F;
+    border-color: #D6A84F;
+    color: #173D2B;
+}
+
+.customer-login-card .register-text {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.customer-login-card .register-text a {
+    color: #173D2B;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.customer-login-card .register-text a:hover {
+    color: #D6A84F;
+}
+
+
+/* ==================================
+   GREENLAC HOMEPAGE
+================================== */
+
+.gl-home {
+    background-color: #F8F9F5;
+    padding: 65px 0;
+}
+
+.gl-home-content {
+    padding: 25px 35px 25px 12px;
+}
+
+.gl-home-label,
+.gl-about-label {
+    display: inline-block;
+    color: #A17B32;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+.gl-home-content h1 {
+    color: #173D2B;
+    font-size: clamp(38px, 4.5vw, 54px);
+    font-weight: 750;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.gl-home-content h1 span {
+    color: #A17B32;
+}
+
+.gl-home-content p {
+    color: #626D65;
+    font-size: 15px;
+    line-height: 1.85;
+    margin-bottom: 15px;
+}
+
+.gl-home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.gl-home-customer,
+.gl-home-seller {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.gl-home-customer {
+    background: #173D2B;
+    color: #FFFFFF;
+    border: 1px solid #173D2B;
+}
+
+.gl-home-customer:hover {
+    background: #24583D;
+    color: #FFFFFF;
+}
+
+.gl-home-seller {
+    background: transparent;
+    color: #173D2B;
+    border: 1px solid #173D2B;
+}
+
+.gl-home-seller:hover {
+    background: #173D2B;
+    color: #FFFFFF;
+}
+
+
+/* MAIN IMAGE */
+
+.gl-home-image {
+    padding: 20px;
+}
+
+.gl-home-image img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+/* ABOUT SECTION */
+
+.gl-about {
+    background: #FFFFFF;
+    padding: 75px 0;
+    border-bottom: 1px solid #E5E9E3;
+}
+
+.gl-about h2 {
+    color: #173D2B;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin: 0;
+    max-width: 400px;
+}
+
+.gl-about p {
+    color: #626D65;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 13px;
+}
+
+
+/* CUSTOMER AND SELLER SECTION */
+
+.gl-join-section {
+    background: #F8F9F5;
+    padding: 75px 0;
+}
+
+.gl-join-heading {
+    margin-bottom: 35px;
+}
+
+.gl-join-heading span {
+    color: #A17B32;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.gl-join-heading h2 {
+    color: #173D2B;
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.gl-join-card {
+    background: #FFFFFF;
+    border: 1px solid #E5E9E3;
+    border-radius: 8px;
+    padding: 32px;
+    height: 100%;
+    transition: 0.2s ease;
+}
+
+.gl-join-card:hover {
+    border-color: #B9CBBE;
+}
+
+.gl-join-icon {
+    color: #173D2B;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.gl-join-card h3 {
+    color: #173D2B;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.gl-join-card p {
+    color: #626D65;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 75px;
+}
+
+.gl-join-card a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #173D2B;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+.gl-join-card a:hover {
+    color: #A17B32;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+    .gl-home-content {
+        padding: 15px;
+    }
+
+    .gl-home-image img {
+        height: 350px;
+    }
+}
+
+@media (max-width: 575px) {
+    .gl-home {
+        padding: 40px 0;
+    }
+
+    .gl-home-content h1 {
+        font-size: 38px;
+    }
+
+    .gl-home-actions {
+        flex-direction: column;
+    }
+
+    .gl-home-customer,
+    .gl-home-seller {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .gl-home-image {
+        padding: 10px 12px;
+    }
+
+    .gl-home-image img {
+        height: 270px;
+    }
+
+    .gl-about,
+    .gl-join-section {
+        padding: 50px 0;
+    }
+
+    .gl-about h2,
+    .gl-join-heading h2 {
+        font-size: 26px;
+        margin-bottom: 20px;
+    }
+
+    .gl-join-card {
+        padding: 25px;
+    }
+}

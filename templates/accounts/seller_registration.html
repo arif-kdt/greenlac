@@ -1,0 +1,142 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Seller Register | GreenLac{% endblock %}
+
+{% block content %}
+
+<section class="register-section">
+
+    <div class="container">
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-8 col-lg-6">
+
+                <div class="register-card">
+
+                    <!-- Heading -->
+                    <div class="text-center mb-4">
+
+                        <h2>Become a Seller</h2>
+
+                        <p>
+                            Join GreenLac and grow your local grocery business.
+                        </p>
+
+                    </div>
+
+                    <!-- Seller Registration Form -->
+                    <form method="POST">
+
+                        {% csrf_token %}
+
+                        <!-- First Name and Last Name -->
+                        <div class="row">
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="first_name" class="form-label">
+                                    First Name
+                                </label>
+
+                                <input type="text" class="form-control" id="first_name" name="first_name"
+                                    placeholder="Enter first name" autocomplete="given-name" required>
+
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="last_name" class="form-label">
+                                    Last Name
+                                </label>
+
+                                <input type="text" class="form-control" id="last_name" name="last_name"
+                                    placeholder="Enter last name" autocomplete="family-name" required>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="mb-3">
+
+                            <label for="phone" class="form-label">
+                                Phone Number
+                            </label>
+
+                            <input type="tel" class="form-control" id="phone" name="phone"
+                                placeholder="Enter phone number" autocomplete="tel" required>
+
+                        </div>
+
+                        <!-- Email -->
+                        <div class="mb-3">
+
+                            <label for="email" class="form-label">
+                                Email Address
+                            </label>
+
+                            <input type="email" class="form-control" id="email" name="email"
+                                placeholder="Enter email address" autocomplete="email" required>
+
+                        </div>
+
+                        <!-- Password -->
+                        <div class="mb-3">
+
+                            <label for="password" class="form-label">
+                                Password
+                            </label>
+
+                            <input type="password" class="form-control" id="password" name="password"
+                                placeholder="Create a password" autocomplete="new-password" required>
+
+                        </div>
+
+                        <!-- Confirm Password -->
+                        <div class="mb-4">
+
+                            <label for="confirm_password" class="form-label">
+                                Confirm Password
+                            </label>
+
+                            <input type="password" class="form-control" id="confirm_password" name="confirm_password"
+                                placeholder="Confirm your password" autocomplete="new-password" required>
+
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="d-grid">
+
+                            <button type="submit" class="btn register-btn">
+                                Register as Seller
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                    <!-- Login Link -->
+                    <div class="text-center mt-4">
+
+                        <p class="login-text">
+                            Already registered as a seller?
+                            <a href="{% url 'accounts:seller_login' %}">
+                                Login here
+                            </a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

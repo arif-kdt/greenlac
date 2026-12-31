@@ -1,0 +1,129 @@
+:root {
+    --seller-green: #173D2B;
+    --seller-green-dark: #102C1F;
+    --seller-green-light: #28543B;
+    --seller-cream: #F8F9F5;
+    --seller-gold: #D6A84F;
+    --seller-text: #26352B;
+    --seller-muted: #788579;
+}
+
+body {
+    background-color: var(--seller-cream);
+    color: var(--seller-text);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* NAVBAR */
+.seller-navbar {
+    background-color: var(--seller-green);
+    padding: 14px 0;
+    /* box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08); */
+}
+
+.seller-brand {
+    color: #fff !important;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.seller-brand i {
+    color: var(--seller-gold);
+}
+
+.seller-brand-label {
+    font-size: 11px;
+    font-weight: 500;
+    background-color: var(--seller-green-light);
+    color: #E8D7A9;
+    padding: 4px 8px;
+    border-radius: 5px;
+    margin-left: 5px;
+    vertical-align: middle;
+}
+
+.seller-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 13px !important;
+    transition: 0.2s;
+}
+
+.seller-navbar .nav-link:hover,
+.seller-navbar .nav-link:focus {
+    color: var(--seller-gold);
+}
+
+.seller-toggler {
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    font-size: 24px;
+}
+
+.seller-toggler:focus {
+    box-shadow: none;
+}
+
+.seller-user-info {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.4;
+}
+
+.seller-user-name {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.seller-user-info small {
+    color: #B8C8BA;
+    font-size: 11px;
+}
+
+.seller-logout-btn {
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 6px;
+    font-size: 13px;
+    padding: 8px 14px;
+}
+
+.seller-logout-btn:hover {
+    background-color: #fff;
+    color: var(--seller-green);
+}
+
+/* MAIN */
+.seller-main {
+    flex: 1;
+    min-height: 75vh;
+}
+
+/* FOOTER */
+.seller-footer {
+    background-color: var(--seller-green-dark);
+    color: #B8C8BA;
+    padding: 18px 0;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+    .seller-navbar .navbar-nav {
+        margin-top: 15px;
+    }
+
+    .seller-user-info {
+        margin-top: 12px;
+    }
+
+    .seller-logout-btn {
+        margin-top: 10px;
+        margin-bottom: 12px;
+    }
+}

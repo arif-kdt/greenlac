@@ -1,0 +1,87 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}About | GreenLac{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="about-hero">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+                <span class="about-tag">ABOUT GREENLAC</span>
+
+                <h1>
+                    Bringing Local Groceries
+                    <span>Closer to You.</span>
+                </h1>
+
+                <p>
+                    GreenLac is a grocery platform designed to connect
+                    local grocery sellers with customers across
+                    Lakshadweep, making everyday shopping more
+                    convenient and accessible.
+                </p>
+
+                <a href="/" class="btn about-btn">
+                    Explore GreenLac
+                </a>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="about-image">
+                    <img src="{% static 'images/about-grocery.png' %}" alt="Fresh fruits and vegetables">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Our Story -->
+<section class="about-story">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+                <div class="story-image">
+                    <img src="{% static 'images/local-grocery.jpg' %}" alt="Local grocery shop">
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <span class="section-tag">OUR STORY</span>
+
+                <h2>
+                    A Better Way to Shop Locally
+                </h2>
+
+                <p>
+                    In island communities like Lakshadweep, finding
+                    available grocery products can sometimes be
+                    challenging. Customers may need to visit multiple
+                    shops just to find the products they need.
+                </p>
+
+                <p>
+                    At the same time, many small local grocery
+                    businesses have limited opportunities to showcase
+                    their products and reach more customers.
+                </p>
+
+                <p>
+                    GreenLac aims to bridge this gap by providing a
+                    digital space where local sellers can display
+                    available products and customers can discover
+                    groceries more conveniently.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}

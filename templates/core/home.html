@@ -1,0 +1,159 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}GreenLac | Your Local Grocery Marketplace{% endblock %}
+
+{% block content %}
+
+<!-- MAIN SECTION -->
+<section class="gl-home">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6 gl-home-content">
+
+                <span class="gl-home-label">
+                    YOUR LOCAL GROCERY MARKETPLACE
+                </span>
+
+                <h1>
+                    Your everyday groceries,
+                    <span>all in one place.</span>
+                </h1>
+
+                <p>
+                    Looking for something from your nearby grocery shop?
+                    GreenLac helps you discover local stores and check
+                    the products they have available.
+                </p>
+
+                <p>
+                    Whether you're here to shop or run a grocery business,
+                    there's a place for you at GreenLac.
+                </p>
+
+                <div class="gl-home-actions">
+
+                    <a href="{% url 'accounts:customer_registration' %}" class="gl-home-customer">
+                        <i class="bi bi-basket2"></i>
+                        I'm a Customer
+                    </a>
+
+                    <a href="/accounts/seller-registration/" class="gl-home-seller">
+                        <i class="bi bi-shop"></i>
+                        I'm a Seller
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6 gl-home-image">
+                <img src="{% static 'images/home-grocery.png' %}" alt="Fresh groceries and vegetables">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ABOUT GREENLAC -->
+<section class="gl-about">
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-5">
+                <span class="gl-about-label">WHY WE STARTED</span>
+
+                <h2>
+                    Making local grocery shopping a little easier.
+                </h2>
+            </div>
+
+            <div class="col-lg-7">
+                <p>
+                    Finding out what's available at different grocery shops
+                    can take time, especially when shops are spread across
+                    the community.
+                </p>
+
+                <p>
+                    GreenLac brings local shops and customers together.
+                    Customers can explore available products, while shop
+                    owners get a simple way to showcase what they sell.
+                </p>
+
+                <p>
+                    It's about making local shopping more convenient and
+                    helping neighbourhood businesses grow.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- TWO OPTIONS -->
+<section class="gl-join-section">
+    <div class="container">
+
+        <div class="text-center gl-join-heading">
+            <span>GET STARTED</span>
+            <h2>How would you like to use GreenLac?</h2>
+        </div>
+
+        <div class="row justify-content-center g-4">
+
+            <div class="col-md-6">
+                <div class="gl-join-card">
+
+                    <div class="gl-join-icon">
+                        <i class="bi bi-basket2"></i>
+                    </div>
+
+                    <h3>For Customers</h3>
+
+                    <p>
+                        Browse products from local grocery shops and
+                        find what you need without visiting multiple stores.
+                    </p>
+
+                    <a href="{% url 'accounts:customer_registration' %}">
+                        Create Customer Account
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="gl-join-card">
+
+                    <div class="gl-join-icon">
+                        <i class="bi bi-shop"></i>
+                    </div>
+
+                    <h3>For Sellers</h3>
+
+                    <p>
+                        Own a grocery shop? Register your business and
+                        showcase your products to customers through GreenLac.
+                    </p>
+
+                    <a href="/accounts/seller-registration/">
+                        Register Your Shop
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

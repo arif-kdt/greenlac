@@ -1,0 +1,85 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Seller Login | GreenLac{% endblock %}
+
+{% block content %}
+
+<section class="customer-login-section">
+
+    <div class="container">
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-6 col-lg-5">
+
+                <div class="customer-login-card">
+
+                    <!-- Heading -->
+                    <div class="text-center mb-4">
+
+                        <h2>Welcome Back, Seller!</h2>
+
+                        <p>
+                            Login to your GreenLac seller account.
+                        </p>
+
+                    </div>
+
+                    <!-- Login Form -->
+                    <form method="POST">
+
+                        {% csrf_token %}
+
+                        <!-- Email or Phone -->
+                        <div class="mb-3">
+
+                            <label for="login_id" class="form-label">
+                                Email or Phone Number
+                            </label>
+
+                            <input type="text" class="form-control" id="login_id" name="login_id"
+                                placeholder="Enter email or phone number" autocomplete="username" required>
+
+                        </div>
+
+                        <!-- Password -->
+                        <div class="mb-3">
+
+                            <label for="password" class="form-label">
+                                Password
+                            </label>
+
+                            <input type="password" class="form-control" id="password" name="password"
+                                placeholder="Enter your password" autocomplete="current-password" required>
+
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="customer-login-btn">
+                            Seller Login
+                        </button>
+
+                        <!-- Registration Link -->
+                        <p class="register-text">
+
+                            Don't have a seller account?
+
+                            <a href="{% url 'accounts:seller_registration' %}">
+                                Register here
+                            </a>
+
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
