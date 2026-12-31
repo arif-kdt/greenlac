@@ -22,20 +22,25 @@ class Shop(models.Model):
     def __str__(self):
         return self.shop_name
 
+class SellingQuantity(models.Model):
+    pass
 
-class Product(models.Model):
+
+class Inventory(models.Model):
     grocery = models.ForeignKey(Grocery, on_delete=models.PROTECT, related_name='products')
-    shop_name = models.ForeignKey(Shop, on_delete=models.CASCADE, related_name='products')
+    shop = models.ForeignKey(Shop, on_delete=models.CASCADE, related_name='products')
     local_name = models.CharField(max_length=150, blank=True)
     stock = models.DecimalField(default=0, blank=False)
 
-    created_at = models.DateTimeField(auto_now_add=True)
-    updated_at = models.DateTimeField(auto_now=True)
     is_active = models.BooleanField(default=True)
 
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+    
     class Meta:
         verbose_name_plural = 'Products'
 
     def __str__(self):
-        return self.local_name or self.grocery.name
+        return self.grocery.name
+
 
